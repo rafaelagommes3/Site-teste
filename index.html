@@ -1,0 +1,1931 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Massoterapia Valorizada — Técnica, Posicionamento e Carreira</title>
+  <meta name="description" content="Transforme seu conhecimento em massoterapia em um trabalho valorizado e bem pago. Técnicas, posicionamento e experiência premium para atrair clientes de verdade." />
+  <meta name="keywords" content="massoterapia, estética, curso de massagem, massoterapeuta, carreira, posicionamento profissional" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================
+       RESET & VARIÁVEIS
+       ========================= */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --roxo: #6b2d8e;
+      --roxo-escuro: #4a1e66;
+      --roxo-claro: #8e47b8;
+      --rosa: #e85a9e;
+      --rosa-claro: #f7b8d4;
+      --rosa-suave: #fdeaf2;
+      --laranja: #f58a4b;
+      --laranja-claro: #fcb07a;
+      --creme: #fff9f4;
+      --branco: #ffffff;
+      --texto: #2b1b3a;
+      --texto-claro: #6a5f72;
+      --cinza-suave: #f5f0f6;
+
+      --gradiente: linear-gradient(135deg, #6b2d8e 0%, #e85a9e 60%, #f58a4b 100%);
+      --gradiente-suave: linear-gradient(135deg, #fdeaf2 0%, #fff9f4 100%);
+      --gradiente-botao: linear-gradient(135deg, #e85a9e 0%, #f58a4b 100%);
+
+      --sombra: 0 10px 30px rgba(107, 45, 142, 0.08);
+      --sombra-forte: 0 20px 50px rgba(107, 45, 142, 0.18);
+      --raio: 16px;
+      --raio-pequeno: 10px;
+      --transicao: 0.3s ease;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--texto);
+      background: var(--branco);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      height: auto;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--texto);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 100px 0;
+    }
+
+    /* =========================
+       BOTÕES
+       ========================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 32px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      transition: var(--transicao);
+      text-align: center;
+      letter-spacing: 0.2px;
+    }
+
+    .btn-primary {
+      background: var(--gradiente-botao);
+      color: var(--branco);
+      box-shadow: 0 8px 24px rgba(232, 90, 158, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(232, 90, 158, 0.45);
+    }
+
+    .btn-secundario {
+      background: transparent;
+      color: var(--roxo);
+      border: 2px solid var(--roxo);
+    }
+
+    .btn-secundario:hover {
+      background: var(--roxo);
+      color: var(--branco);
+    }
+
+    /* =========================
+       HEADER
+       ========================= */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(107, 45, 142, 0.06);
+      transition: var(--transicao);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      background: var(--gradiente);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--texto);
+      transition: var(--transicao);
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--rosa);
+    }
+
+    .btn-nav {
+      padding: 12px 24px;
+      font-size: 0.9rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.5rem;
+      color: var(--roxo);
+    }
+
+    /* =========================
+       HERO
+       ========================= */
+    .hero {
+      padding: 160px 0 100px;
+      background: var(--gradiente-suave);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -200px;
+      right: -200px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(232, 90, 158, 0.25), transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: -150px;
+      left: -150px;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(245, 138, 75, 0.2), transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(107, 45, 142, 0.08);
+      color: var(--roxo);
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.6vw, 3.6rem);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      background: var(--gradiente);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--texto-claro);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-imagem {
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--sombra-forte);
+      aspect-ratio: 4/5;
+      background: linear-gradient(135deg, #f7b8d4 0%, #fcb07a 100%);
+    }
+
+    .hero-imagem img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: 30px;
+      left: -30px;
+      background: var(--branco);
+      padding: 18px 24px;
+      border-radius: 16px;
+      box-shadow: var(--sombra);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-badge strong {
+      display: block;
+      color: var(--roxo);
+      font-size: 1.2rem;
+    }
+
+    .hero-badge span {
+      font-size: 0.85rem;
+      color: var(--texto-claro);
+    }
+
+    .hero-badge-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--gradiente-botao);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--branco);
+      font-size: 1.2rem;
+    }
+
+    /* =========================
+       TÍTULOS DE SEÇÃO
+       ========================= */
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 70px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--rosa);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      color: var(--texto-claro);
+      font-size: 1.05rem;
+    }
+
+    /* =========================
+       SOBRE
+       ========================= */
+    .sobre {
+      background: var(--branco);
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .sobre-imagem {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      aspect-ratio: 4/5;
+      box-shadow: var(--sombra-forte);
+    }
+
+    .sobre-imagem img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .sobre-imagem::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 60%, rgba(107, 45, 142, 0.3));
+    }
+
+    .sobre-texto h2 {
+      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+      margin-bottom: 20px;
+    }
+
+    .sobre-texto p {
+      color: var(--texto-claro);
+      margin-bottom: 20px;
+      font-size: 1.02rem;
+    }
+
+    .sobre-formacao {
+      list-style: none;
+      margin: 30px 0;
+    }
+
+    .sobre-formacao li {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 0;
+      color: var(--texto);
+      font-weight: 500;
+    }
+
+    .sobre-formacao li::before {
+      content: "✦";
+      color: var(--rosa);
+      font-size: 1.1rem;
+    }
+
+    /* =========================
+       AUTORIDADE (YOUTUBE)
+       ========================= */
+    .autoridade {
+      background: var(--gradiente);
+      color: var(--branco);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .autoridade::before {
+      content: "";
+      position: absolute;
+      top: -200px;
+      right: -100px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent 70%);
+      border-radius: 50%;
+    }
+
+    .autoridade-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .autoridade h2 {
+      color: var(--branco);
+      font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+      margin-bottom: 24px;
+    }
+
+    .autoridade blockquote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      border-left: 4px solid var(--laranja-claro);
+      padding: 14px 0 14px 24px;
+      margin: 30px 0;
+      color: rgba(255, 255, 255, 0.95);
+    }
+
+    .autoridade p {
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 30px;
+      font-size: 1.05rem;
+    }
+
+    .btn-youtube {
+      background: var(--branco);
+      color: var(--roxo);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-youtube:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+    }
+
+    .youtube-preview {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 30px;
+      backdrop-filter: blur(10px);
+    }
+
+    .video-card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: var(--transicao);
+      cursor: pointer;
+    }
+
+    .video-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .video-card:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: translateX(4px);
+    }
+
+    .video-thumb {
+      width: 70px;
+      height: 70px;
+      border-radius: 10px;
+      background: var(--gradiente-botao);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+
+    .video-info strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 4px;
+      font-size: 1.05rem;
+    }
+
+    .video-info span {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    /* =========================
+       MÉTODO
+       ========================= */
+    .metodo {
+      background: var(--cinza-suave);
+    }
+
+    .metodo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .metodo-card {
+      background: var(--branco);
+      padding: 36px 28px;
+      border-radius: 20px;
+      transition: var(--transicao);
+      border: 1px solid rgba(107, 45, 142, 0.06);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .metodo-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--gradiente-botao);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease;
+    }
+
+    .metodo-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--sombra-forte);
+    }
+
+    .metodo-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .metodo-numero {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      background: var(--gradiente);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 18px;
+      display: block;
+    }
+
+    .metodo-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    .metodo-card p {
+      color: var(--texto-claro);
+      font-size: 0.95rem;
+    }
+
+    .metodo-destaque {
+      text-align: center;
+      margin-top: 60px;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      color: var(--roxo);
+      font-style: italic;
+    }
+
+    /* =========================
+       LEADS (FORMULÁRIO)
+       ========================= */
+    .leads {
+      background: var(--gradiente-suave);
+      position: relative;
+    }
+
+    .leads-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .leads-texto h2 {
+      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+      margin-bottom: 20px;
+    }
+
+    .leads-texto p {
+      color: var(--texto-claro);
+      margin-bottom: 30px;
+    }
+
+    .leads-beneficios {
+      list-style: none;
+    }
+
+    .leads-beneficios li {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      align-items: flex-start;
+    }
+
+    .leads-check {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--gradiente-botao);
+      color: var(--branco);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .leads-beneficios strong {
+      display: block;
+      color: var(--texto);
+      margin-bottom: 4px;
+    }
+
+    .leads-beneficios span {
+      color: var(--texto-claro);
+      font-size: 0.95rem;
+    }
+
+    .form-card {
+      background: var(--branco);
+      border-radius: 24px;
+      padding: 44px;
+      box-shadow: var(--sombra-forte);
+    }
+
+    .form-group {
+      margin-bottom: 26px;
+    }
+
+    .form-label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--texto);
+      font-size: 0.95rem;
+    }
+
+    .radio-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .radio-option {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      border: 2px solid var(--cinza-suave);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: var(--transicao);
+      font-size: 0.95rem;
+    }
+
+    .radio-option:hover {
+      border-color: var(--rosa-claro);
+      background: var(--rosa-suave);
+    }
+
+    .radio-option input {
+      accent-color: var(--rosa);
+      cursor: pointer;
+    }
+
+    .radio-option input:checked + span {
+      color: var(--roxo);
+      font-weight: 600;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 2px solid var(--cinza-suave);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      transition: var(--transicao);
+      background: var(--branco);
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-color: var(--rosa);
+      box-shadow: 0 0 0 4px rgba(232, 90, 158, 0.1);
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-submit {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .form-aviso {
+      text-align: center;
+      margin-top: 18px;
+      font-size: 0.85rem;
+      color: var(--texto-claro);
+    }
+
+    /* =========================
+       TREINAMENTOS
+       ========================= */
+    .treinamentos {
+      background: var(--branco);
+    }
+
+    .treinamentos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .treinamento-card {
+      background: var(--branco);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--sombra);
+      transition: var(--transicao);
+      border: 1px solid rgba(107, 45, 142, 0.06);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .treinamento-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--sombra-forte);
+    }
+
+    .treinamento-header {
+      padding: 40px 30px 30px;
+      background: var(--gradiente-suave);
+      position: relative;
+    }
+
+    .treinamento-badge {
+      display: inline-block;
+      background: var(--gradiente-botao);
+      color: var(--branco);
+      padding: 5px 14px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+
+    .treinamento-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    .treinamento-card > p {
+      padding: 0 30px;
+      color: var(--texto-claro);
+      margin: 20px 0;
+      font-size: 0.95rem;
+    }
+
+    .treinamento-lista {
+      list-style: none;
+      padding: 0 30px 30px;
+      flex: 1;
+    }
+
+    .treinamento-lista li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 0;
+      font-size: 0.92rem;
+      color: var(--texto);
+    }
+
+    .treinamento-lista li::before {
+      content: "→";
+      color: var(--laranja);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .treinamento-footer {
+      padding: 0 30px 30px;
+    }
+
+    .treinamento-footer .btn {
+      width: 100%;
+    }
+
+    /* =========================
+       BLOG
+       ========================= */
+    .blog {
+      background: var(--cinza-suave);
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .blog-grid > article:first-child {
+      grid-column: span 3;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 0;
+    }
+
+    .blog-grid > article:first-child .blog-imagem {
+      aspect-ratio: auto;
+      height: 100%;
+      min-height: 320px;
+    }
+
+    .blog-grid > article:first-child .blog-conteudo {
+      padding: 40px;
+    }
+
+    .blog-grid > article:first-child .blog-conteudo h3 {
+      font-size: 1.7rem;
+    }
+
+    .blog-card {
+      background: var(--branco);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transicao);
+      box-shadow: var(--sombra);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--sombra-forte);
+    }
+
+    .blog-imagem {
+      aspect-ratio: 16/10;
+      background: var(--gradiente);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .blog-imagem img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .blog-imagem::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent, rgba(107, 45, 142, 0.25));
+    }
+
+    .blog-conteudo {
+      padding: 28px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-categoria {
+      display: inline-block;
+      color: var(--rosa);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 12px;
+    }
+
+    .blog-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+
+    .blog-card p {
+      color: var(--texto-claro);
+      font-size: 0.93rem;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+
+    .blog-leia {
+      font-weight: 600;
+      color: var(--roxo);
+      font-size: 0.9rem;
+      transition: var(--transicao);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .blog-card:hover .blog-leia {
+      color: var(--rosa);
+      gap: 10px;
+    }
+
+    /* =========================
+       EXPERIÊNCIA
+       ========================= */
+    .experiencia {
+      background: var(--branco);
+    }
+
+    .experiencia-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .experiencia-texto h2 {
+      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+      margin-bottom: 20px;
+    }
+
+    .experiencia-texto > p {
+      color: var(--texto-claro);
+      margin-bottom: 34px;
+    }
+
+    .experiencia-itens {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .experiencia-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 20px;
+      background: var(--gradiente-suave);
+      border-radius: 16px;
+      transition: var(--transicao);
+    }
+
+    .experiencia-item:hover {
+      transform: translateX(6px);
+    }
+
+    .experiencia-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--gradiente-botao);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+      color: var(--branco);
+    }
+
+    .experiencia-item h4 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .experiencia-item p {
+      color: var(--texto-claro);
+      font-size: 0.92rem;
+    }
+
+    .experiencia-imagem {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      aspect-ratio: 4/5;
+      box-shadow: var(--sombra-forte);
+    }
+
+    .experiencia-imagem img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* =========================
+       CTA FINAL
+       ========================= */
+    .cta-final {
+      background: var(--gradiente);
+      color: var(--branco);
+      text-align: center;
+      padding: 120px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-final::before,
+    .cta-final::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .cta-final::before {
+      top: -200px;
+      left: -200px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.12), transparent 70%);
+    }
+
+    .cta-final::after {
+      bottom: -200px;
+      right: -200px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent 70%);
+    }
+
+    .cta-final-conteudo {
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .cta-final h2 {
+      color: var(--branco);
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 24px;
+    }
+
+    .cta-final p {
+      font-size: 1.15rem;
+      margin-bottom: 40px;
+      opacity: 0.95;
+    }
+
+    .cta-final .btn {
+      background: var(--branco);
+      color: var(--roxo);
+      font-size: 1.05rem;
+      padding: 18px 40px;
+    }
+
+    .cta-final .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+    }
+
+    /* =========================
+       FOOTER
+       ========================= */
+    footer {
+      background: var(--roxo-escuro);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 70px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--branco);
+      margin-bottom: 18px;
+    }
+
+    .footer-sobre p {
+      font-size: 0.93rem;
+      line-height: 1.7;
+    }
+
+    footer h4 {
+      color: var(--branco);
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      font-size: 0.93rem;
+      transition: var(--transicao);
+    }
+
+    .footer-links a:hover {
+      color: var(--rosa-claro);
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .footer-social a {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transicao);
+      font-size: 1.1rem;
+    }
+
+    .footer-social a:hover {
+      background: var(--gradiente-botao);
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+      font-size: 0.87rem;
+      opacity: 0.7;
+    }
+
+    /* =========================
+       RESPONSIVO
+       ========================= */
+    @media (max-width: 960px) {
+      section {
+        padding: 70px 0;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--branco);
+        flex-direction: column;
+        padding: 24px;
+        gap: 20px;
+        box-shadow: var(--sombra);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .hero {
+        padding: 130px 0 70px;
+      }
+
+      .hero-grid,
+      .sobre-grid,
+      .autoridade-grid,
+      .leads-grid,
+      .experiencia-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+
+      .hero-imagem {
+        max-width: 440px;
+        margin: 0 auto;
+      }
+
+      .hero-badge {
+        left: 20px;
+      }
+
+      .metodo-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .treinamentos-grid,
+      .blog-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .blog-grid > article:first-child {
+        grid-column: span 1;
+        grid-template-columns: 1fr;
+      }
+
+      .blog-grid > article:first-child .blog-conteudo {
+        padding: 28px;
+      }
+
+      .blog-grid > article:first-child .blog-conteudo h3 {
+        font-size: 1.3rem;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+
+      .form-card {
+        padding: 30px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .metodo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+      }
+
+      .hero-ctas .btn {
+        width: 100%;
+      }
+    }
+
+    /* =========================
+       ANIMAÇÕES SUAVES
+       ========================= */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">Massoterapia Valorizada</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#metodo">Método</a></li>
+          <li><a href="#treinamentos">Treinamentos</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#leads" class="btn btn-primary btn-nav">Quero começar</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-conteudo">
+        <span class="hero-tag">Massoterapia • Estética • Carreira</span>
+        <h1>Transforme seu conhecimento em massoterapia em um <span>trabalho valorizado e bem pago</span></h1>
+        <p>Aprenda técnicas, posicionamento e experiência premium para atrair clientes de verdade — sem romantização, sem achismo, com estratégia real de mercado.</p>
+        <div class="hero-ctas">
+          <a href="#leads" class="btn btn-primary">Quero me tornar uma profissional valorizada</a>
+          <a href="#metodo" class="btn btn-secundario">Conhecer o método</a>
+        </div>
+      </div>
+      <div class="hero-imagem">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80" alt="Profissional de massoterapia realizando atendimento" />
+        <div class="hero-badge">
+          <div class="hero-badge-icon">★</div>
+          <div>
+            <strong>+10 anos</strong>
+            <span>de experiência prática</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container sobre-grid">
+      <div class="sobre-imagem">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80" alt="Especialista em massoterapia e estética" />
+      </div>
+      <div class="sobre-texto">
+        <span class="section-tag">Sobre mim</span>
+        <h2>Uma visão técnica e crítica do mercado da massoterapia</h2>
+        <p>Construí minha trajetória unindo formação técnica, prática clínica e observação aguçada do mercado. Hoje ajudo profissionais que querem transformar a massoterapia em uma carreira real — com reconhecimento, posicionamento e retorno financeiro.</p>
+        <p>Não ensino fórmulas prontas. Ensino o que realmente funciona no dia a dia, analisando atendimentos, espaços e experiências de clientes em spas e clínicas.</p>
+
+        <ul class="sobre-formacao">
+          <li>Especialista em Massoterapia</li>
+          <li>Formada em Fisioterapia</li>
+          <li>Pós em Estética e Cosmetologia</li>
+          <li>Experiência prática em spas e clínicas de alto padrão</li>
+        </ul>
+
+        <a href="#leads" class="btn btn-primary">Quero aprender com você</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTORIDADE -->
+  <section class="autoridade">
+    <div class="container autoridade-grid">
+      <div>
+        <span class="section-tag" style="color: var(--laranja-claro);">Autoridade</span>
+        <h2>Conteúdo real para quem quer crescer de verdade</h2>
+        <blockquote>
+          Eu ensino o que realmente funciona no mercado — sem romantização.
+        </blockquote>
+        <p>No meu canal do YouTube eu mostro bastidores, faço análise crítica de atendimentos e compartilho estratégias que profissionais de alto nível usam — e que ninguém conta nos cursos comuns.</p>
+        <a href="#" class="btn btn-youtube">▶ Assistir no YouTube</a>
+      </div>
+
+      <div class="youtube-preview">
+        <div class="video-card">
+          <div class="video-thumb">▶</div>
+          <div class="video-info">
+            <strong>Análise de um Spa 5 estrelas</strong>
+            <span>O que eles fazem de diferente</span>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb">▶</div>
+          <div class="video-info">
+            <strong>Como cobrar sem medo</strong>
+            <span>Posicionamento e valor percebido</span>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb">▶</div>
+          <div class="video-info">
+            <strong>Erros que impedem seu crescimento</strong>
+            <span>Análise sincera do mercado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÉTODO -->
+  <section class="metodo" id="metodo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Método</span>
+        <h2>Quatro pilares que transformam massagem em carreira</h2>
+        <p>Não é apenas técnica — é a construção de uma profissional preparada para se posicionar, cobrar bem e entregar uma experiência que os clientes querem repetir.</p>
+      </div>
+
+      <div class="metodo-grid">
+        <div class="metodo-card">
+          <span class="metodo-numero">01</span>
+          <h3>Técnica Profissional</h3>
+          <p>Fundamentos sólidos, manobras bem executadas e segurança no atendimento. A base de tudo.</p>
+        </div>
+        <div class="metodo-card">
+          <span class="metodo-numero">02</span>
+          <h3>Experiência do Cliente</h3>
+          <p>Cada detalhe importa: aroma, som, toque, conversa. Transformar sessão em memória.</p>
+        </div>
+        <div class="metodo-card">
+          <span class="metodo-numero">03</span>
+          <h3>Posicionamento Estratégico</h3>
+          <p>Como você se comunica, cobra e aparece. A diferença entre ser mais uma e ser referência.</p>
+        </div>
+        <div class="metodo-card">
+          <span class="metodo-numero">04</span>
+          <h3>Modernização</h3>
+          <p>Protocolos atuais, menu de serviços, branding e presença digital. Massoterapia com cara de 2026.</p>
+        </div>
+      </div>
+
+      <p class="metodo-destaque">Aqui não é só massagem — é construção de carreira.</p>
+    </div>
+  </section>
+
+  <!-- LEADS -->
+  <section class="leads" id="leads">
+    <div class="container leads-grid">
+      <div class="leads-texto">
+        <span class="section-tag">Diagnóstico</span>
+        <h2>Vamos entender onde você está hoje</h2>
+        <p>Responda 4 perguntas rápidas e receba um direcionamento personalizado sobre o próximo passo na sua carreira.</p>
+
+        <ul class="leads-beneficios">
+          <li>
+            <span class="leads-check">✓</span>
+            <div>
+              <strong>Direcionamento real</strong>
+              <span>Nada de conversa genérica — análise do seu momento.</span>
+            </div>
+          </li>
+          <li>
+            <span class="leads-check">✓</span>
+            <div>
+              <strong>Sem enrolação</strong>
+              <span>4 perguntas. Resposta no seu WhatsApp.</span>
+            </div>
+          </li>
+          <li>
+            <span class="leads-check">✓</span>
+            <div>
+              <strong>Indicação certa</strong>
+              <span>O treinamento ideal para o seu nível.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form-card" id="formLead">
+        <div class="form-group">
+          <label class="form-label">Qual seu nível hoje?</label>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="nivel" value="iniciante" required />
+              <span>Iniciante — nunca atendi</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="nivel" value="atende" />
+              <span>Já atendo clientes</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="nivel" value="especializar" />
+              <span>Quero me especializar</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="dificuldade">Qual sua maior dificuldade hoje?</label>
+          <textarea class="form-textarea" id="dificuldade" name="dificuldade" placeholder="Conte em poucas palavras…" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Você pretende viver da massoterapia?</label>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="intencao" value="sim" required />
+              <span>Sim, é meu objetivo</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="intencao" value="avaliando" />
+              <span>Ainda estou avaliando</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="whatsapp">WhatsApp</label>
+          <input type="tel" id="whatsapp" name="whatsapp" class="form-input" placeholder="(00) 00000-0000" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary form-submit">Quero dar o próximo passo →</button>
+        <p class="form-aviso">Seus dados estão seguros. Uso apenas para te enviar o direcionamento.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- TREINAMENTOS -->
+  <section class="treinamentos" id="treinamentos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Treinamentos</span>
+        <h2>Do primeiro atendimento à profissional de referência</h2>
+        <p>Treinamentos pensados por nível — claros, objetivos e com foco em resultado real.</p>
+      </div>
+
+      <div class="treinamentos-grid">
+        <div class="treinamento-card">
+          <div class="treinamento-header">
+            <span class="treinamento-badge">Iniciante</span>
+            <h3>Base da Massoterapia</h3>
+          </div>
+          <p>Para quem está começando e quer aprender do zero com segurança.</p>
+          <ul class="treinamento-lista">
+            <li>Anatomia prática aplicada</li>
+            <li>Manobras fundamentais</li>
+            <li>Montagem de sessão profissional</li>
+            <li>Primeiros atendimentos com confiança</li>
+          </ul>
+          <div class="treinamento-footer">
+            <a href="#leads" class="btn btn-secundario">Quero conhecer</a>
+          </div>
+        </div>
+
+        <div class="treinamento-card">
+          <div class="treinamento-header">
+            <span class="treinamento-badge">Intermediário</span>
+            <h3>Profissional Valorizada</h3>
+          </div>
+          <p>Para quem já atende e quer cobrar mais, ser reconhecida e atrair clientes melhores.</p>
+          <ul class="treinamento-lista">
+            <li>Experiência premium do cliente</li>
+            <li>Posicionamento e precificação</li>
+            <li>Menu de serviços estratégico</li>
+            <li>Marca pessoal que converte</li>
+          </ul>
+          <div class="treinamento-footer">
+            <a href="#leads" class="btn btn-primary">Quero conhecer</a>
+          </div>
+        </div>
+
+        <div class="treinamento-card">
+          <div class="treinamento-header">
+            <span class="treinamento-badge">Especialização</span>
+            <h3>Carreira de Alto Padrão</h3>
+          </div>
+          <p>Para quem quer atuar em spas, clínicas de alto padrão ou montar seu próprio espaço.</p>
+          <ul class="treinamento-lista">
+            <li>Protocolos exclusivos</li>
+            <li>Gestão de espaço próprio</li>
+            <li>Clientes de ticket alto</li>
+            <li>Autoridade no mercado</li>
+          </ul>
+          <div class="treinamento-footer">
+            <a href="#leads" class="btn btn-secundario">Quero conhecer</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Conteúdo</span>
+        <h2>Conhecimento direto para sua carreira</h2>
+        <p>Artigos curtos, objetivos e feitos para quem quer crescer de verdade.</p>
+      </div>
+
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=1000&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Guia completo</span>
+            <h3>O que é massoterapia e como começar do zero</h3>
+            <p>Um panorama honesto de como entrar na profissão, o que estudar primeiro e os passos para dar o primeiro atendimento com segurança.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Carreira</span>
+            <h3>Quanto ganha um massoterapeuta em 2025</h3>
+            <p>Números reais do mercado, faixas de cobrança e o que define quem fatura bem.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Formação</span>
+            <h3>Vale a pena fazer curso de massagem?</h3>
+            <p>Quando investir, o que observar em um curso e os sinais de uma boa formação.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Especialização</span>
+            <h3>Áreas de especialização para massoterapeutas</h3>
+            <p>Drenagem, esportiva, relaxante, estética: como escolher sua área com estratégia.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Clientes</span>
+            <h3>Como conseguir seus primeiros clientes</h3>
+            <p>Do boca a boca ao Instagram: caminhos práticos para lotar a agenda no começo.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Direcionamento</span>
+            <h3>Massoterapia ou estética: qual escolher?</h3>
+            <p>Diferenças reais de mercado, perfil e possibilidades para você decidir com clareza.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Legislação</span>
+            <h3>Preciso de certificado para trabalhar com massagem?</h3>
+            <p>O que a lei exige, o que o mercado cobra e como se proteger profissionalmente.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Espaço</span>
+            <h3>Como montar um espaço simples de atendimento</h3>
+            <p>Mínimo viável profissional: o essencial para começar sem quebrar e parecer caro.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Crescimento</span>
+            <h3>Os erros que fazem massoterapeutas não crescerem</h3>
+            <p>Os padrões que travam a carreira — e o que fazer para sair deles agora.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-imagem">
+            <img src="https://images.unsplash.com/photo-1562887284-f6ae92ac63b7?w=800&q=80" alt="" />
+          </div>
+          <div class="blog-conteudo">
+            <span class="blog-categoria">Precificação</span>
+            <h3>Como cobrar pelo seu atendimento sem medo</h3>
+            <p>A fórmula real de precificação: custo, posicionamento e valor percebido.</p>
+            <a href="#" class="blog-leia">Ler artigo →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIÊNCIA -->
+  <section class="experiencia">
+    <div class="container experiencia-grid">
+      <div class="experiencia-texto">
+        <span class="section-tag">Diferencial</span>
+        <h2>O detalhe é o que muda tudo</h2>
+        <p>Analiso spas, clínicas e atendimentos para trazer para você o que os espaços de alto padrão fazem — e o que os profissionais comuns ignoram.</p>
+
+        <div class="experiencia-itens">
+          <div class="experiencia-item">
+            <div class="experiencia-icon">✨</div>
+            <div>
+              <h4>Experiência do cliente</h4>
+              <p>Do primeiro contato ao pós-sessão — cada ponto é oportunidade.</p>
+            </div>
+          </div>
+          <div class="experiencia-item">
+            <div class="experiencia-icon">📋</div>
+            <div>
+              <h4>Menu de serviços</h4>
+              <p>Portfólio que comunica valor, diferencia e justifica preço.</p>
+            </div>
+          </div>
+          <div class="experiencia-item">
+            <div class="experiencia-icon">💎</div>
+            <div>
+              <h4>Percepção de valor</h4>
+              <p>O que faz o cliente pagar mais e voltar sempre — sem desconto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="experiencia-imagem">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80" alt="Detalhes de um espaço de massoterapia de alto padrão" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <div class="container cta-final-conteudo">
+      <h2>Se você quer viver da massoterapia com estratégia, posicionamento e profissionalismo — esse é o seu lugar.</h2>
+      <p>Pare de atender por pouco. Comece a construir uma carreira que valoriza seu conhecimento e seu tempo.</p>
+      <a href="#leads" class="btn">Quero começar agora →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-sobre">
+          <div class="footer-logo">Massoterapia Valorizada</div>
+          <p>Construindo carreiras sólidas na massoterapia e estética através de técnica, posicionamento e experiência premium.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="YouTube">▶</a>
+            <a href="#" aria-label="TikTok">🎵</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#metodo">Método</a></li>
+            <li><a href="#treinamentos">Treinamentos</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Treinamentos</h4>
+          <ul class="footer-links">
+            <li><a href="#treinamentos">Base da Massoterapia</a></li>
+            <li><a href="#treinamentos">Profissional Valorizada</a></li>
+            <li><a href="#treinamentos">Alto Padrão</a></li>
+            <li><a href="#leads">Diagnóstico gratuito</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contato</h4>
+          <ul class="footer-links">
+            <li><a href="#leads">Formulário</a></li>
+            <li><a href="#">WhatsApp</a></li>
+            <li><a href="#">contato@exemplo.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Massoterapia Valorizada. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Máscara WhatsApp
+    const whatsapp = document.getElementById('whatsapp');
+    if (whatsapp) {
+      whatsapp.addEventListener('input', (e) => {
+        let v = e.target.value.replace(/\D/g, '').slice(0, 11);
+        if (v.length > 10) {
+          v = v.replace(/(\d{2})(\d{5})(\d{0,4})/, '($1) $2-$3');
+        } else if (v.length > 6) {
+          v = v.replace(/(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3');
+        } else if (v.length > 2) {
+          v = v.replace(/(\d{2})(\d{0,5})/, '($1) $2');
+        } else if (v.length > 0) {
+          v = v.replace(/(\d{0,2})/, '($1');
+        }
+        e.target.value = v;
+      });
+    }
+
+    // Submissão do formulário
+    const form = document.getElementById('formLead');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"]');
+        const original = btn.textContent;
+        btn.textContent = 'Enviando...';
+        btn.disabled = true;
+        setTimeout(() => {
+          btn.textContent = '✓ Recebido! Em breve te chamo no WhatsApp';
+          form.reset();
+          setTimeout(() => {
+            btn.textContent = original;
+            btn.disabled = false;
+          }, 4000);
+        }, 900);
+      });
+    }
+
+    // Header com sombra ao rolar
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        header.style.boxShadow = '0 4px 20px rgba(107, 45, 142, 0.08)';
+      } else {
+        header.style.boxShadow = 'none';
+      }
+    });
+
+    // Animação reveal ao rolar
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.metodo-card, .treinamento-card, .blog-card, .experiencia-item, .leads-beneficios li').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
